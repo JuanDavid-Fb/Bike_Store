@@ -1,0 +1,11 @@
+node_modules
+.env
+uploads/productos/*
+!uploads/productos/trek-fuel-ex-8.png
+!uploads/productos/scott-scale-940.png
+!uploads/productos/specialized-tarmac-sl8-comp.png
+!uploads/productos/trek-domane-al-5.png
+!uploads/productos/specialized-diverge-comp-e5.png
+!uploads/productos/trek-fx-3.png
+!uploads/productos/specialized-turbo-vado-4.png
+!uploads/productos/sunday-blueprint.png
